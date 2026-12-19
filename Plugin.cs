@@ -1,12 +1,11 @@
 using BepInEx;
 using BepInEx.Logging;
-using BepInEx.PluginInfoProps;
 using BepInEx.Unity.IL2CPP;
 using HarmonyLib;
 
 namespace PlatformSpoofer;
 
-[BepInPlugin(MyPluginInfo.PLUGIN_GUID, "LimeSpoofer", "v1.0.0")]
+[BepInPlugin("in.isroot.susnetwork.limespoofer", "LimeSpoofer", "v1.0.0")]
 [BepInProcess("Among Us.exe")]
 public class PlatformSpooferPlugin : BasePlugin
 {
